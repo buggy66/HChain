@@ -1,0 +1,5 @@
+# SmartOptions board digest
+# verify: sha256sum data/board/2026-12-08.json  (from https://option.42069.me)
+date    2026-12-08
+sha256  f3cf64c84c6f38708c94ae2ceb532cd7ec54fce2b33dc41ba7a239f329ab6b24
+prev    8a9036c888fead9914760492c7799cd695884cd3fe79c522cd4e4666269d3dc7
