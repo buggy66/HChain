@@ -13,7 +13,7 @@ board is not the one this repository committed.
 The chain is also served as `https://option.42069.me/data/proof.json`, and
 `python scripts/proof.py` verifies a local build against it.
 
-Chain head: `6e6a8cc4116a96ab44ceeaa92679e293f30515a792d26c3c402bfc4b2d25368f`
+Chain head: `6b0d98867865c1f80b8990414975d1580ac4ba34c46dd9d56851b74f8921aea5`
 Anchor repository: https://github.com/buggy66/HChain
 
 *Why this exists:* a backfilled track record is the most valuable thing a copycat
